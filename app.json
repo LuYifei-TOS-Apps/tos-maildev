@@ -1,0 +1,26 @@
+{
+  "id": "maildev",
+  "recipe": "maildev-v1",
+  "version": "3.0.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-maildev#readme",
+  "official": "https://github.com/maildev/maildev",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "MailDev",
+      "auth": "MailDev contributors",
+      "descript": "Capture test emails over SMTP and inspect them from an inbox on your NAS.",
+      "important": "For development on a trusted network. Read the generated SMTP and web credentials from the application data directory.",
+      "release_note": "Initial TOS package for MailDev 3.0.0."
+    },
+    "zh-cn": {
+      "name": "MailDev",
+      "auth": "MailDev 贡献者",
+      "descript": "通过 SMTP 接收测试邮件，在 NAS 网页收件箱中查看。",
+      "important": "适用于可信开发网络。SMTP 与网页密码由首次启动生成，可从应用数据目录读取。",
+      "release_note": "MailDev 3.0.0 的首个 TOS 安装包。"
+    }
+  }
+}
